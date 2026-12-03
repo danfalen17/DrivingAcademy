@@ -5,7 +5,7 @@ namespace DrivingAcademy.Data;
 internal sealed class AcademyContext : DbContext
 {
     private const string ConnectionString =
-        "Server=localhost;Port=3306;Database=driving_academy;User ID=root;Password=1702;";
+        "Server=mysql;Port=3306;Database=proj3104;User ID=proj3104;Password=3104;";
 
     protected override void OnConfiguring(DbContextOptionsBuilder options)
     {

@@ -82,20 +82,8 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 6,
+          "SelectedChildIndex": 3,
           "Children": [
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "MainWindow.Tracks.cs",
-              "DocumentMoniker": "C:\\Temp\\ispp31\\DrivingAcademy\\DrivingAcademy\\DrivingAcademy\\MainWindow.Tracks.cs",
-              "RelativeDocumentMoniker": "DrivingAcademy\\MainWindow.Tracks.cs",
-              "ToolTip": "C:\\Temp\\ispp31\\DrivingAcademy\\DrivingAcademy\\DrivingAcademy\\MainWindow.Tracks.cs",
-              "RelativeToolTip": "DrivingAcademy\\MainWindow.Tracks.cs",
-              "ViewState": "AgIAAH0AAAAAAAAAAAAAwIgAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-23T05:59:00.748Z"
-            },
             {
               "$type": "Document",
               "DocumentIndex": 4,
@@ -135,6 +123,31 @@
             },
             {
               "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.Results.cs",
+              "DocumentMoniker": "C:\\Temp\\ispp31\\DrivingAcademy\\DrivingAcademy\\DrivingAcademy\\MainWindow.Results.cs",
+              "RelativeDocumentMoniker": "DrivingAcademy\\MainWindow.Results.cs",
+              "ToolTip": "C:\\Temp\\ispp31\\DrivingAcademy\\DrivingAcademy\\DrivingAcademy\\MainWindow.Results.cs",
+              "RelativeToolTip": "DrivingAcademy\\MainWindow.Results.cs",
+              "ViewState": "AgIAAIIAAAAAAAAAAAAAAOoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-23T05:48:36.047Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MainWindow.Tracks.cs",
+              "DocumentMoniker": "C:\\Temp\\ispp31\\DrivingAcademy\\DrivingAcademy\\DrivingAcademy\\MainWindow.Tracks.cs",
+              "RelativeDocumentMoniker": "DrivingAcademy\\MainWindow.Tracks.cs",
+              "ToolTip": "C:\\Temp\\ispp31\\DrivingAcademy\\DrivingAcademy\\DrivingAcademy\\MainWindow.Tracks.cs",
+              "RelativeToolTip": "DrivingAcademy\\MainWindow.Tracks.cs",
+              "ViewState": "AgIAAH0AAAAAAAAAAAAAwIgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-23T05:59:00.748Z"
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 8,
               "Title": "AssemblyInfo.cs",
               "DocumentMoniker": "C:\\Temp\\ispp31\\DrivingAcademy\\DrivingAcademy\\DrivingAcademy\\AssemblyInfo.cs",
@@ -156,19 +169,6 @@
               "ViewState": "AgIAABgAAAAAAAAAAAAowAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-23T05:46:46.256Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "MainWindow.Results.cs",
-              "DocumentMoniker": "C:\\Temp\\ispp31\\DrivingAcademy\\DrivingAcademy\\DrivingAcademy\\MainWindow.Results.cs",
-              "RelativeDocumentMoniker": "DrivingAcademy\\MainWindow.Results.cs",
-              "ToolTip": "C:\\Temp\\ispp31\\DrivingAcademy\\DrivingAcademy\\DrivingAcademy\\MainWindow.Results.cs",
-              "RelativeToolTip": "DrivingAcademy\\MainWindow.Results.cs",
-              "ViewState": "AgIAAJAAAAAAAAAAAAAQwOoAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-23T05:48:36.047Z",
-              "EditorCaption": ""
             },
             {
               "$type": "Document",

@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("DrivingAcademy")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+94d11776f5f91775edabb0af6ba1644f04b8b344")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+56cf9c37d6233c050e1acf65626bc65fafff98ae")]
 [assembly: System.Reflection.AssemblyProductAttribute("DrivingAcademy")]
 [assembly: System.Reflection.AssemblyTitleAttribute("DrivingAcademy")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

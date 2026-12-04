@@ -3,6 +3,14 @@
   "WorkspaceRootPath": "C:\\Temp\\ispp31\\DrivingAcademy\\DrivingAcademy\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{D8DE46A8-73EC-C85C-C667-4962D692B3FF}|DrivingAcademy\\DrivingAcademy.csproj|c:\\temp\\ispp31\\drivingacademy\\drivingacademy\\drivingacademy\\data\\academycontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8DE46A8-73EC-C85C-C667-4962D692B3FF}|DrivingAcademy\\DrivingAcademy.csproj|solutionrelative:drivingacademy\\data\\academycontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8DE46A8-73EC-C85C-C667-4962D692B3FF}|DrivingAcademy\\DrivingAcademy.csproj|c:\\temp\\ispp31\\drivingacademy\\drivingacademy\\drivingacademy\\mainwindow.configurations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8DE46A8-73EC-C85C-C667-4962D692B3FF}|DrivingAcademy\\DrivingAcademy.csproj|solutionrelative:drivingacademy\\mainwindow.configurations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{D8DE46A8-73EC-C85C-C667-4962D692B3FF}|DrivingAcademy\\DrivingAcademy.csproj|c:\\temp\\ispp31\\drivingacademy\\drivingacademy\\drivingacademy\\mainwindow.results.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{D8DE46A8-73EC-C85C-C667-4962D692B3FF}|DrivingAcademy\\DrivingAcademy.csproj|solutionrelative:drivingacademy\\mainwindow.results.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -15,20 +23,12 @@
       "RelativeMoniker": "D:0:0:{D8DE46A8-73EC-C85C-C667-4962D692B3FF}|DrivingAcademy\\DrivingAcademy.csproj|solutionrelative:drivingacademy\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{D8DE46A8-73EC-C85C-C667-4962D692B3FF}|DrivingAcademy\\DrivingAcademy.csproj|c:\\temp\\ispp31\\drivingacademy\\drivingacademy\\drivingacademy\\data\\academycontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D8DE46A8-73EC-C85C-C667-4962D692B3FF}|DrivingAcademy\\DrivingAcademy.csproj|solutionrelative:drivingacademy\\data\\academycontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{D8DE46A8-73EC-C85C-C667-4962D692B3FF}|DrivingAcademy\\DrivingAcademy.csproj|c:\\temp\\ispp31\\drivingacademy\\drivingacademy\\drivingacademy\\mainwindow.users.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{D8DE46A8-73EC-C85C-C667-4962D692B3FF}|DrivingAcademy\\DrivingAcademy.csproj|solutionrelative:drivingacademy\\mainwindow.users.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{D8DE46A8-73EC-C85C-C667-4962D692B3FF}|DrivingAcademy\\DrivingAcademy.csproj|c:\\temp\\ispp31\\drivingacademy\\drivingacademy\\drivingacademy\\mainwindow.tracks.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{D8DE46A8-73EC-C85C-C667-4962D692B3FF}|DrivingAcademy\\DrivingAcademy.csproj|solutionrelative:drivingacademy\\mainwindow.tracks.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{D8DE46A8-73EC-C85C-C667-4962D692B3FF}|DrivingAcademy\\DrivingAcademy.csproj|c:\\temp\\ispp31\\drivingacademy\\drivingacademy\\drivingacademy\\mainwindow.configurations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D8DE46A8-73EC-C85C-C667-4962D692B3FF}|DrivingAcademy\\DrivingAcademy.csproj|solutionrelative:drivingacademy\\mainwindow.configurations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{D8DE46A8-73EC-C85C-C667-4962D692B3FF}|DrivingAcademy\\DrivingAcademy.csproj|c:\\temp\\ispp31\\drivingacademy\\drivingacademy\\drivingacademy\\mainwindow.cars.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -82,11 +82,11 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 3,
+          "SelectedChildIndex": 2,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 5,
               "Title": "MainWindow.Users.cs",
               "DocumentMoniker": "C:\\Temp\\ispp31\\DrivingAcademy\\DrivingAcademy\\DrivingAcademy\\MainWindow.Users.cs",
               "RelativeDocumentMoniker": "DrivingAcademy\\MainWindow.Users.cs",
@@ -98,45 +98,43 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 3,
               "Title": "MainWindow.xaml",
               "DocumentMoniker": "C:\\Temp\\ispp31\\DrivingAcademy\\DrivingAcademy\\DrivingAcademy\\MainWindow.xaml",
               "RelativeDocumentMoniker": "DrivingAcademy\\MainWindow.xaml",
               "ToolTip": "C:\\Temp\\ispp31\\DrivingAcademy\\DrivingAcademy\\DrivingAcademy\\MainWindow.xaml",
               "RelativeToolTip": "DrivingAcademy\\MainWindow.xaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-11-22T14:49:57.778Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-22T14:49:57.778Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 0,
               "Title": "AcademyContext.cs",
               "DocumentMoniker": "C:\\Temp\\ispp31\\DrivingAcademy\\DrivingAcademy\\DrivingAcademy\\Data\\AcademyContext.cs",
               "RelativeDocumentMoniker": "DrivingAcademy\\Data\\AcademyContext.cs",
               "ToolTip": "C:\\Temp\\ispp31\\DrivingAcademy\\DrivingAcademy\\DrivingAcademy\\Data\\AcademyContext.cs",
               "RelativeToolTip": "DrivingAcademy\\Data\\AcademyContext.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAcAAAAVAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAIAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-23T05:48:44.899Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 2,
               "Title": "MainWindow.Results.cs",
               "DocumentMoniker": "C:\\Temp\\ispp31\\DrivingAcademy\\DrivingAcademy\\DrivingAcademy\\MainWindow.Results.cs",
               "RelativeDocumentMoniker": "DrivingAcademy\\MainWindow.Results.cs",
               "ToolTip": "C:\\Temp\\ispp31\\DrivingAcademy\\DrivingAcademy\\DrivingAcademy\\MainWindow.Results.cs",
               "RelativeToolTip": "DrivingAcademy\\MainWindow.Results.cs",
-              "ViewState": "AgIAAIIAAAAAAAAAAAAAAOoAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAOUAAAAAAAAAAAAAAOoAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-23T05:48:36.047Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-23T05:48:36.047Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 6,
               "Title": "MainWindow.Tracks.cs",
               "DocumentMoniker": "C:\\Temp\\ispp31\\DrivingAcademy\\DrivingAcademy\\DrivingAcademy\\MainWindow.Tracks.cs",
               "RelativeDocumentMoniker": "DrivingAcademy\\MainWindow.Tracks.cs",
@@ -172,7 +170,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 4,
               "Title": "MainWindow.xaml.cs",
               "DocumentMoniker": "C:\\Temp\\ispp31\\DrivingAcademy\\DrivingAcademy\\DrivingAcademy\\MainWindow.xaml.cs",
               "RelativeDocumentMoniker": "DrivingAcademy\\MainWindow.xaml.cs",
@@ -180,8 +178,7 @@
               "RelativeToolTip": "DrivingAcademy\\MainWindow.xaml.cs",
               "ViewState": "AgIAAHIAAAAAAAAAAAAkwH0AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-22T14:49:55.773Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-22T14:49:55.773Z"
             },
             {
               "$type": "Document",
@@ -209,13 +206,13 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 1,
               "Title": "MainWindow.Configurations.cs",
               "DocumentMoniker": "C:\\Temp\\ispp31\\DrivingAcademy\\DrivingAcademy\\DrivingAcademy\\MainWindow.Configurations.cs",
               "RelativeDocumentMoniker": "DrivingAcademy\\MainWindow.Configurations.cs",
               "ToolTip": "C:\\Temp\\ispp31\\DrivingAcademy\\DrivingAcademy\\DrivingAcademy\\MainWindow.Configurations.cs",
               "RelativeToolTip": "DrivingAcademy\\MainWindow.Configurations.cs",
-              "ViewState": "AgIAAEAAAAAAAAAAAAAcwGEAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGEAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-22T22:55:58.303Z"
             },

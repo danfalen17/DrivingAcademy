@@ -1,23 +1,23 @@
 {
   "format": 1,
   "restore": {
-    "D:\\CourseProject\\DrivingAcademy\\DrivingAcademy.Tests\\DrivingAcademy.Tests.csproj": {}
+    "C:\\Temp\\ispp31\\DrivingAcademy\\DrivingAcademy\\DrivingAcademy.Tests\\DrivingAcademy.Tests.csproj": {}
   },
   "projects": {
-    "D:\\CourseProject\\DrivingAcademy\\DrivingAcademy.Tests\\DrivingAcademy.Tests.csproj": {
+    "C:\\Temp\\ispp31\\DrivingAcademy\\DrivingAcademy\\DrivingAcademy.Tests\\DrivingAcademy.Tests.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\CourseProject\\DrivingAcademy\\DrivingAcademy.Tests\\DrivingAcademy.Tests.csproj",
+        "projectUniqueName": "C:\\Temp\\ispp31\\DrivingAcademy\\DrivingAcademy\\DrivingAcademy.Tests\\DrivingAcademy.Tests.csproj",
         "projectName": "DrivingAcademy.Tests",
-        "projectPath": "D:\\CourseProject\\DrivingAcademy\\DrivingAcademy.Tests\\DrivingAcademy.Tests.csproj",
-        "packagesPath": "C:\\Users\\Falen\\.nuget\\packages\\",
-        "outputPath": "D:\\CourseProject\\DrivingAcademy\\DrivingAcademy.Tests\\obj\\",
+        "projectPath": "C:\\Temp\\ispp31\\DrivingAcademy\\DrivingAcademy\\DrivingAcademy.Tests\\DrivingAcademy.Tests.csproj",
+        "packagesPath": "C:\\Users\\0109-04\\.nuget\\packages\\",
+        "outputPath": "C:\\Temp\\ispp31\\DrivingAcademy\\DrivingAcademy\\DrivingAcademy.Tests\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
-          "D:\\VisualStudioSDK\\NuGetPackages"
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\Falen\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\0109-04\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],

@@ -77,3 +77,4 @@ C:\Temp\ispp31\DrivingAcademy\DrivingAcademy\DrivingAcademy\obj\Debug\net10.0-wi
 C:\Temp\ispp31\DrivingAcademy\DrivingAcademy\DrivingAcademy\obj\Debug\net10.0-windows\DrivingAcademy.pdb
 C:\Temp\ispp31\DrivingAcademy\DrivingAcademy\DrivingAcademy\obj\Debug\net10.0-windows\DrivingAcademy.genruntimeconfig.cache
 C:\Temp\ispp31\DrivingAcademy\DrivingAcademy\DrivingAcademy\obj\Debug\net10.0-windows\ref\DrivingAcademy.dll
+C:\Temp\ispp31\DrivingAcademy\DrivingAcademy\DrivingAcademy\bin\Debug\net10.0-windows\DrivingAcademy.runtimeconfig.dev.json
